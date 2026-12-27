@@ -22,10 +22,19 @@ coverage/
 *.p12
 *.p8
 *.mobileprovision
-**/service-account*.json
+**/*service-account*.json
+**/*firebase-adminsdk*.json
+*.pem
+*.key
 **/local.properties
 # Generated platform dependencies
 **/Pods/
 **/.symlinks/
 **/Flutter/ephemeral/
+# Generated artifacts and logs
+*.log
+*.apk
+*.aab
+*.ipa
 # Keep pubspec.lock and .fvmrc tracked for reproducibility.
+# Review generated platform rules during initialization.
