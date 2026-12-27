@@ -1,0 +1,5 @@
+# Testing and release gates
+
+Every version must pass relevant unit, BLoC/Cubit, widget and integration tests plus regression tests before release. Use flutter_test, bloc_test, mocktail and integration_test. Unit tests cover domain logic, error mapping and repository behavior; BLoC tests cover state transitions and failures; widget tests cover rendering, interactions and accessibility; integration tests cover critical journeys on configured devices. Use fake data and isolated Firebase emulators/test environments, never production accounts.
+
+CI: verify formatting (`dart format --output=none --set-exit-if-changed .`), run `flutter analyze`, `flutter test --coverage`, integration tests on configured Android/iOS runners, secrets checks and platform builds. Exact commands and runners will be verified after initialization. Review coverage for critical paths; numeric threshold to be approved before CI setup. Failed mandatory checks block release. QA verifies the candidate artifact and owner approves tagging/distribution. No tests have run yet because no application exists.
