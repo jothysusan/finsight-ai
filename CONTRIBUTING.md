@@ -1,0 +1,3 @@
+# Contributing
+
+Before each checklist item, explain objective, rationale, dependencies, files, implementation and test plan; obtain owner approval. Use feature branches and focused conventional commits after initial repository bootstrap. Open a PR with scope, decisions, tests and known limitations. Require passing CI and owner approval before merging or releasing. Never commit secrets, signing keys, private data or production credentials. Review dependency licenses and avoid unnecessary dependencies. Use Dart formatting, meaningful names, constructor injection and small testable units. Update documentation and changelog with behavior changes. Report failures honestly; do not mark unverified work complete.
